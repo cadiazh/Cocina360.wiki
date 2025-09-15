@@ -1,10 +1,10 @@
 # Cocina 360  
-
+## 1. Logo
 <p align="center">
   <img width="400" height="350" alt="logo1" src="https://github.com/user-attachments/assets/f5792153-8660-42a8-a41a-aa3985c72fd9" />
 </p>
 
-## Modelo Verbal Definitivo 
+## 2. Modelo Verbal Definitivo 
 
 Cocina 360 es una plataforma web interactiva diseñada para conectar a los entusiastas de la cocina. Permite a los usuarios descubrir, compartir y organizar recetas, ofreciendo una experiencia dinámica y participativa. Además, los usuarios pueden interactuar con el contenido a través de comentarios, valoraciones y la creación de colecciones personalizadas. Esto les permite guardar sus recetas favoritas y organizarlas de acuerdo a sus preferencias personales, creando una experiencia única y adaptada a sus necesidades culinarias.
 
@@ -51,11 +51,11 @@ Cocina 360 es una plataforma web interactiva diseñada para conectar a los entus
 * Facilitar la experiencia culinaria con pasos claros, ingredientes organizados y herramientas como el exportado a PDF.  
 * Proveer estadísticas útiles para destacar recetas populares y mejorar la interacción.  
 
-## Diagrama de clases
+## 3. Diagrama de clases
 
 ![alt](https://github.com/cadiazh/Cocina360/blob/8efddff1de1abdae59cb23a70b9ea00a0c459177/frontPage/static/images/diagrama_clases_entrega1.jpg)
 
-## Diagrama de Arquitectura
+## 4. Diagrama de Arquitectura
 
 ![alt](url)
 
