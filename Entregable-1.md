@@ -34,7 +34,7 @@ Cocina 360 es una plataforma web interactiva diseñada para conectar a los entus
 ***
 ## **2.3 Beneficio de la Propuesta:**
 
-#### Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporcionando un espacio donde pueden interactuar, compartir y organizar recetas de manera fácil y accesible. Además, fomenta la creatividad culinaria y la interacción entre usuarios, creando una comunidad activa de cocina. La personalización de colecciones permite una experiencia más organizada, mientras que las valoraciones y comentarios enriquecen la calidad del contenido disponible.
+Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporcionando un espacio donde pueden interactuar, compartir y organizar recetas de manera fácil y accesible. Además, fomenta la creatividad culinaria y la interacción entre usuarios, creando una comunidad activa de cocina. La personalización de colecciones permite una experiencia más organizada, mientras que las valoraciones y comentarios enriquecen la calidad del contenido disponible.
 
 ***
 ## **2.4 Funcionalidades principales:**  
