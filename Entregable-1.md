@@ -1,16 +1,26 @@
-## Logo
+# Cocina 360  
 
-![alt](<img width="194" height="173" alt="logo1" src="https://github.com/user-attachments/assets/7081b79e-0196-4bcc-b4b9-f53d9f2d21bb" />)
+<p align="center">
+  <img width="400" height="350" alt="logo1" src="https://github.com/user-attachments/assets/f5792153-8660-42a8-a41a-aa3985c72fd9" />
+</p>
 
-## Modelo Verbal Definitivo – *Cocina 360*  
+## Modelo Verbal Definitivo 
 
-**Nombre de la aplicación:**  
-Cocina 360  
+Cocina 360 es una plataforma web interactiva diseñada para conectar a los entusiastas de la cocina. Permite a los usuarios descubrir, compartir y organizar recetas, ofreciendo una experiencia dinámica y participativa. Además, los usuarios pueden interactuar con el contenido a través de comentarios, valoraciones y la creación de colecciones personalizadas. Esto les permite guardar sus recetas favoritas y organizarlas de acuerdo a sus preferencias personales, creando una experiencia única y adaptada a sus necesidades culinarias.
 
-**Descripción:**  
-*Cocina 360* es una plataforma web que permite a los usuarios crear, compartir y gestionar recetas de cocina de manera interactiva. La aplicación ofrece una experiencia integral donde los usuarios pueden registrar sus recetas, añadir ingredientes y pasos de preparación, y acceder a un repositorio organizado de contenidos culinarios.  
+## **Alcance del Proyecto:**
 
-**Usuarios del sistema:**  
+* Este proyecto abarca el diseño y desarrollo de una plataforma web con las siguientes funcionalidades:
+
+* Descubrimiento de recetas: Los usuarios pueden explorar una amplia variedad de recetas clasificadas por tipo de comida, ingredientes, tiempo de preparación, dificultad, entre otros. Esto les permitirá descubrir nuevas opciones culinarias de manera fácil y rápida.
+
+* Creación y gestión de recetas: Los usuarios tienen la capacidad de agregar sus propias recetas a la plataforma. Podrán incluir los ingredientes, pasos de preparación, fotos y otros detalles relevantes, lo que permitirá una rica variedad de contenidos culinarios generados por la comunidad.
+
+* Interacción con el contenido: Los usuarios pueden comentar y valorar las recetas, fomentando un entorno colaborativo donde todos pueden compartir consejos, opiniones y mejoras para cada receta. Esta interacción también fortalecerá la comunidad de la plataforma.
+
+* Sistema de registro y autenticación: Los usuarios deberán registrarse e iniciar sesión para crear y guardar sus recetas, así como para interactuar con las recetas existentes (comentarios, valoraciones). Este sistema garantizará que los usuarios puedan personalizar su experiencia y acceder a sus recetas y colecciones de manera segura.
+
+## **Actores Involucrados:**
 - **Usuarios finales:**  
   - Registrarse en la plataforma.  
   - Crear, editar, eliminar y buscar sus propias recetas.  
@@ -21,19 +31,25 @@ Cocina 360
   - Supervisar estadísticas y actividad de los usuarios.  
   - Mantener la integridad del sistema a través del panel de administración de Django.  
 
-**Funcionalidades principales:**  
-1. Sistema de autenticación: registro, login y logout.  
+***
+## **Beneficio de la Propuesta:**
+
+#### Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporcionando un espacio donde pueden interactuar, compartir y organizar recetas de manera fácil y accesible. Además, fomenta la creatividad culinaria y la interacción entre usuarios, creando una comunidad activa de cocina. La personalización de colecciones permite una experiencia más organizada, mientras que las valoraciones y comentarios enriquecen la calidad del contenido disponible.
+
+***
+## **Funcionalidades principales:**  
+1. Sistema de autenticación: registro, login y logout
 2. CRUD completo para recetas, ingredientes y pasos de preparación.  
 3. Búsqueda de recetas por nombre o ingrediente.  
 4. Visualización detallada de recetas con instrucciones paso a paso.    
 5. Estadísticas del sistema, como las recetas más vistas o más comentadas.  
 6. Panel de administración para gestión global de usuarios y contenido.  
 
-**Beneficios esperados:**  
-- Permitir que los usuarios compartan y organicen sus recetas en un solo lugar.  
-- Fomentar la creación de comunidades alrededor de la cocina.  
-- Facilitar la experiencia culinaria con pasos claros, ingredientes organizados y herramientas como el exportado a PDF.  
-- Proveer estadísticas útiles para destacar recetas populares y mejorar la interacción.  
+## **Beneficios esperados:**  
+* Permitir que los usuarios compartan y organicen sus recetas en un solo lugar.  
+* Fomentar la creación de comunidades alrededor de la cocina.  
+* Facilitar la experiencia culinaria con pasos claros, ingredientes organizados y herramientas como el exportado a PDF.  
+* Proveer estadísticas útiles para destacar recetas populares y mejorar la interacción.  
 
 ## Diagrama de clases
 
