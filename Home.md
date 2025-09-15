@@ -9,9 +9,7 @@
 ***
 ## 📌 Enlaces rápidos
 
-[Entregable](https://github.com/cadiazh/Cocina360/wiki/Entregable-1)
-[Guía de estilo de programación](https://github.com/cadiazh/Cocina360/wiki/Guia-de-estilo-de-programaci%C3%B3n)
-[Reglas de programación](https://github.com/cadiazh/Cocina360/wiki/Reglas-de-Programaci%C3%B3n)
-
-
-[Evidencias]()
+* [Entregable](https://github.com/cadiazh/Cocina360/wiki/Entregable-1)
+* [Guía de estilo de programación](https://github.com/cadiazh/Cocina360/wiki/Guia-de-estilo-de-programaci%C3%B3n)
+* [Reglas de programación](https://github.com/cadiazh/Cocina360/wiki/Reglas-de-Programaci%C3%B3n)
+* [Evidencias]()
