@@ -51,9 +51,9 @@ Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporc
 * Proveer estadísticas útiles para destacar recetas populares y mejorar la interacción.  
 
 ## 3. Diagrama de clases
-<img width="960" height="775" alt="Untitled Diagram-Page-2 (1)" src="https://github.com/user-attachments/assets/5bba6579-65a2-4662-bb0d-f6975676a484" />
+<img src="https://github.com/user-attachments/assets/5bba6579-65a2-4662-bb0d-f6975676a484" />
 
 
 ## 4. Diagrama de Arquitectura
+<img src="https://github.com/user-attachments/assets/1fe54143-1cca-4af4-aa54-d8c10e5b36fd" />
 
-![alt](url)
