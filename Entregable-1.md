@@ -1,6 +1,6 @@
 ## 1. Logo
 <p align="center">
-  <img width="400" height="350" alt="logo1" src="https://github.com/user-attachments/assets/f5792153-8660-42a8-a41a-aa3985c72fd9" />
+  <img width="350" height="300" alt="logo1-removebg-preview" src="https://github.com/user-attachments/assets/2e9cf122-abbe-440c-83a5-9bf2bced1dd5" />
 </p>
 
 ## 2. Modelo Verbal Definitivo 
