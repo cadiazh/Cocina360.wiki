@@ -8,7 +8,7 @@
 
 Cocina 360 es una plataforma web interactiva diseñada para conectar a los entusiastas de la cocina. Permite a los usuarios descubrir, compartir y organizar recetas, ofreciendo una experiencia dinámica y participativa. Además, los usuarios pueden interactuar con el contenido a través de comentarios, valoraciones y la creación de colecciones personalizadas. Esto les permite guardar sus recetas favoritas y organizarlas de acuerdo a sus preferencias personales, creando una experiencia única y adaptada a sus necesidades culinarias.
 
-## **2.1 Alcance del Proyecto:**
+### **2.1 Alcance del Proyecto:**
 
 * Este proyecto abarca el diseño y desarrollo de una plataforma web con las siguientes funcionalidades:
 
@@ -20,7 +20,7 @@ Cocina 360 es una plataforma web interactiva diseñada para conectar a los entus
 
 * Sistema de registro y autenticación: Los usuarios deberán registrarse e iniciar sesión para crear y guardar sus recetas, así como para interactuar con las recetas existentes (comentarios, valoraciones). Este sistema garantizará que los usuarios puedan personalizar su experiencia y acceder a sus recetas y colecciones de manera segura.
 
-## **2.2 Actores Involucrados:**
+### **2.2 Actores Involucrados:**
 - **Usuarios finales:**  
   - Registrarse en la plataforma.  
   - Crear, editar, eliminar y buscar sus propias recetas.  
@@ -32,12 +32,12 @@ Cocina 360 es una plataforma web interactiva diseñada para conectar a los entus
   - Mantener la integridad del sistema a través del panel de administración de Django.  
 
 ***
-## **2.3 Beneficio de la Propuesta:**
+### **2.3 Beneficio de la Propuesta:**
 
 Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporcionando un espacio donde pueden interactuar, compartir y organizar recetas de manera fácil y accesible. Además, fomenta la creatividad culinaria y la interacción entre usuarios, creando una comunidad activa de cocina. La personalización de colecciones permite una experiencia más organizada, mientras que las valoraciones y comentarios enriquecen la calidad del contenido disponible.
 
 ***
-## **2.4 Funcionalidades principales:**  
+### **2.4 Funcionalidades principales:**  
 1. Sistema de autenticación: registro, login y logout
 2. CRUD completo para recetas, ingredientes y pasos de preparación.  
 3. Búsqueda de recetas por nombre o ingrediente.  
@@ -45,7 +45,7 @@ Cocina 360 ofrece una plataforma integral para los amantes de la cocina, proporc
 5. Estadísticas del sistema, como las recetas más vistas o más comentadas.  
 6. Panel de administración para gestión global de usuarios y contenido.  
 
-## **2.5 Beneficios esperados:**  
+### **2.5 Beneficios esperados:**  
 * Permitir que los usuarios compartan y organicen sus recetas en un solo lugar.  
 * Fomentar la creación de comunidades alrededor de la cocina.  
 * Facilitar la experiencia culinaria con pasos claros, ingredientes organizados y herramientas como el exportado a PDF.  
