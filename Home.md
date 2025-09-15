@@ -1,6 +1,5 @@
 <h1 align="center">Wiki Cocina 360</h1>
 
-## 1. Logo
 <p align="center">
   <img width="400" height="350" alt="logo1" src="https://github.com/user-attachments/assets/f5792153-8660-42a8-a41a-aa3985c72fd9"/>
 </p>
