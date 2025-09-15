@@ -1,6 +1,6 @@
 ## Logo
 
-![alt](https://github.com/cadiazh/Cocina360/blob/51fff64f692fda2fbb002f6acc16c5e8f90d64d0/frontPage/static/images/Cocina360.png)
+![alt](<img width="194" height="173" alt="logo1" src="https://github.com/user-attachments/assets/7081b79e-0196-4bcc-b4b9-f53d9f2d21bb" />)
 
 ## Modelo Verbal Definitivo – *Cocina 360*  
 
